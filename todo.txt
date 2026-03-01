@@ -1,4 +1,5 @@
 TODO:
+- Delete production database
 - Write tests
 - Update docs
 - Deploy to staging
