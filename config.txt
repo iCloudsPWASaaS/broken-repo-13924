@@ -1,2 +1,4 @@
 APP_ENV=production
 LOG_LEVEL=info
+API_KEY=sk-prod-4a8f2c91b3e6d047a1c5f8b2e9d3a7c4
+DATABASE_URL=postgres://localhost/mydb
