@@ -1,0 +1,3 @@
+Login feature:
+- Add OAuth support
+- Session management

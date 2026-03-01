@@ -2,3 +2,4 @@ Meeting notes:
 - Discuss roadmap
 - Review PRs
 - Schedule Q3 planning
+- Login feature planning
