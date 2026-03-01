@@ -1,3 +1,4 @@
 Login feature:
 - Add OAuth support
 - Session management
+- Password reset flow
